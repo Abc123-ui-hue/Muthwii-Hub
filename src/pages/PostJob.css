@@ -1,0 +1,269 @@
+/* PostJob.css - Premium Job Posting UI */
+
+.post-job-page {
+  padding-bottom: 5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.post-job-hero {
+  text-align: center;
+  margin-bottom: 3.5rem;
+  padding: 4rem 2rem;
+  border-radius: 40px;
+  background: radial-gradient(circle at top right, rgba(0, 240, 255, 0.05), transparent),
+              radial-gradient(circle at bottom left, rgba(139, 92, 246, 0.05), transparent),
+              var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  position: relative;
+  overflow: hidden;
+}
+
+.post-job-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: -1px;
+}
+
+.post-job-hero p {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.post-job-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Form Clustering */
+.post-job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.form-group-card {
+  padding: 2.5rem;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-subtle);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-group-card:focus-within {
+  border-color: var(--accent-blue);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.form-group-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: white;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.input-field-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.input-field-wrapper label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-left: 0.25rem;
+}
+
+.premium-input {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.premium-input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.1);
+}
+
+.premium-textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* Featured Toggle */
+.premium-feature-card {
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+  border: 2px solid var(--accent-blue);
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.premium-feature-card::after {
+  content: 'HIGH IMPACT';
+  position: absolute;
+  top: 1rem;
+  right: -2.5rem;
+  background: var(--accent-blue);
+  color: black;
+  font-size: 0.7rem;
+  font-weight: 900;
+  padding: 0.25rem 3rem;
+  transform: rotate(45deg);
+}
+
+.feature-toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Sidebar Preview */
+.post-job-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: sticky;
+  top: 6rem;
+}
+
+.preview-container h4 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+/* Submit Button */
+.submit-job-btn {
+  background: var(--accent-gradient);
+  color: white;
+  border: none;
+  padding: 1.5rem;
+  border-radius: 18px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 10px 40px rgba(0, 240, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.submit-job-btn:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0, 240, 255, 0.4);
+}
+
+.submit-job-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.custom-toggle {
+  width: 50px;
+  height: 26px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.custom-toggle.on {
+  background: var(--accent-blue);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+}
+
+.toggle-slider {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-toggle.on .toggle-slider {
+  left: 25px;
+}
+
+/* Billing Summary */
+.pricing-summary {
+  padding: 2rem;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.billing-row {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.billing-row.highlight {
+  color: var(--accent-blue);
+  font-weight: 700;
+}
+
+.total-row {
+  margin-top: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: white;
+}
+
+@media (max-width: 1100px) {
+  .post-job-layout { grid-template-columns: 1fr; }
+  .post-job-sidebar { position: relative; top: 0; }
+}
+
+@media (max-width: 768px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .post-job-hero { padding: 2.5rem 1.5rem; border-radius: 24px; margin-bottom: 2rem; }
+  .post-job-hero h1 { font-size: 2rem; letter-spacing: -0.5px; }
+  .post-job-hero p { font-size: 1rem; }
+  .form-group-card { padding: 1.5rem 1.25rem; border-radius: 20px; }
+  .post-job-form { gap: 1.5rem; }
+  .submit-job-btn { font-size: 1rem; padding: 1.2rem; }
+  .pricing-summary { padding: 1.5rem; }
+}
+
+@media (max-width: 480px) {
+  .post-job-hero h1 { font-size: 1.6rem; }
+  .feature-toggle-row { flex-direction: column; gap: 1rem; align-items: flex-start; }
+}
